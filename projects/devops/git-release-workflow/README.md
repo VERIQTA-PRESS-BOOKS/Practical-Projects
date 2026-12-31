@@ -1,6 +1,6 @@
 # Review, release and recover a Git change
 
-Supporting files for the original VERIQTA PRESS follow-along guide. The website provides the explanation and steps; this folder supplies the manifest and validation script.
+Code and scripts for the VERIQTA PRESS follow-along project. The website provides the explanation and steps; this folder supplies the manifest and validation script.
 
 Create a separate practice repository from a copy of `starter/`. Do not make the exercise commits in this shared supporting repository or a workplace repository. Use Git 2.28+ and Bash on macOS, Linux or Git Bash on Windows. No account or cloud service is required for the local workflow.
 

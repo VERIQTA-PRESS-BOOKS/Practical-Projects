@@ -1,1 +1,1 @@
-Synthetic teaching data. No customer or payment information is included.
+Synthetic sample data. No customer or payment information is included.

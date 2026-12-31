@@ -19,7 +19,7 @@ class HealthChecks(unittest.TestCase):
         cls.base = cls.server.stdout.readline().strip()
         if not cls.base.startswith('http://127.0.0.1:'):
             cls.server.terminate()
-            raise RuntimeError('Teaching server did not start')
+            raise RuntimeError('Local service did not start')
 
     @classmethod
     def tearDownClass(cls):

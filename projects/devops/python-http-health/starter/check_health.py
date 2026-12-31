@@ -1,4 +1,4 @@
-"""Check the teaching service response, with bounded reads and a timeout."""
+"""Check the local service response, with bounded reads and a timeout."""
 import argparse
 import json
 import urllib.error
@@ -9,7 +9,7 @@ import urllib.request
 def check(url, timeout=2.0):
     parsed = urllib.parse.urlsplit(url)
     if parsed.scheme != 'http' or parsed.hostname not in ('127.0.0.1', 'localhost'):
-        return 2, 'INVALID TARGET: use the local HTTP teaching service.'
+        return 2, 'INVALID TARGET: use the local HTTP local service.'
     if parsed.username or parsed.password or parsed.fragment:
         return 2, 'INVALID TARGET: credentials and fragments are not supported.'
     # Do not follow redirects to other destinations, or use an environment proxy.

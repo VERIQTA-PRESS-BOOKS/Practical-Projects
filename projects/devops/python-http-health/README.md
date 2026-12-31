@@ -4,7 +4,7 @@ Follow the guide at https://www.veriqtapress.com/projects/work/python-http-healt
 
 Requirements: Python 3.10 or newer; no third-party packages. Copy the starter files into your own exercise directory. In one terminal run `python3 service.py`. In another run `python3 check_health.py`.
 
-The server listens on loopback only. Stop it with Ctrl+C. Use `--port` if 8765 is occupied, then give the matching URL to the checker. This teaching server is not a production deployment server.
+The server listens on loopback only. Stop it with Ctrl+C. Use `--port` if 8765 is occupied, then give the matching URL to the checker. This example server is not a production deployment server.
 
 The checker expects HTTP 200 and a JSON object whose `status` is `ok`. It reports 0 for a matching response, 1 for an HTTP/body-contract failure, and 2 for a rejected target or request/decoding failure. Requests have a timeout and a bounded response read. A request timeout is not a guarantee of an exact wall-clock deadline for every possible network condition.
 

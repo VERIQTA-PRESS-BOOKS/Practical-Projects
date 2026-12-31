@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Original VERIQTA PRESS example. Input is a synthetic five-field format.
+# Summarize the supplied five-field request-log format.
 set -eu
 export LC_ALL=C
 log_file="${1:-requests.log}"

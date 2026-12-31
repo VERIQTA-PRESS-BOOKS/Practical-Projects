@@ -1,4 +1,4 @@
-"""Original VERIQTA PRESS loopback-only teaching service."""
+"""A local HTTP service with healthy and failing response examples."""
 import argparse
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer

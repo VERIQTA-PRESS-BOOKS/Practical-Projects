@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Original VERIQTA PRESS teaching example: format checks, not production approval.
+# Validate the required release-manifest fields.
 set -eu
 manifest="${1:-release.conf}"
 if [ ! -f "$manifest" ]; then
