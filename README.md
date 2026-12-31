@@ -10,3 +10,5 @@ Only reviewed project files belong here. Do not commit manuscripts, credentials,
 - [Investigate a Request Failure with Bash](projects/devops/bash-log-triage/README.md): synthetic logs, repeatable analysis and evidence.
 
 - [Build a Local HTTP Health Check with Python](projects/devops/python-http-health/README.md): response contracts, failure results and integration tests.
+
+- [Verify a Backup by Restoring It](projects/devops/verify-backup-restore/README.md): synthetic files, a controlled fault and byte-for-byte restore checks.
