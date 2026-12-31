@@ -2,18 +2,12 @@
 
 Supporting code, scripts and sample data for the guided projects on the [VERIQTA PRESS website](https://www.veriqtapress.com/projects/).
 
-## Project collections
+## Find your project
 
-Choose a career collection to find its projects, website guides and supporting files.
+Browse the numbered career folders above. Open [DevOps](001-DevOps/) to choose [Beginner](001-DevOps/Beginner/), [Intermediate](001-DevOps/Intermediate/) or [Senior](001-DevOps/Senior/) projects.
 
-- [DevOps](projects/devops/)
+Each project README links to its follow-along website guide and explains its supporting files. Copy the specified files into your own workspace, follow the instructions and run the checks.
 
-## Get started
-
-1. Open a career collection and choose a project.
-2. Read the project README for prerequisites, supporting files and its website guide.
-3. Follow the guide, run the checks and record what you learn.
-
-Use the supplied synthetic data for the exercises. Keep passwords, access tokens, customer records and private screenshots out of public repositories. Optional notes and screenshots on the website stay in your browser; they are not uploaded here.
+Use the supplied synthetic data for exercises. Keep passwords, access tokens, customer records and private screenshots out of public repositories. Optional notes and screenshots on the website stay in your browser; they are not uploaded here.
 
 For questions about these resources, contact [support@veriqta.com](mailto:support@veriqta.com).
