@@ -19,6 +19,6 @@ A nearby deployment, event and error can suggest a question to investigate. Thei
 
 ## Related reading
 
-The timeline builder and sample evidence are adapted from the incident-replay project in [The DevOps Side Project Playbook](https://github.com/veriqta/VERIQTA-NOTES-WORLD/tree/main/6.%20DevOps-Side-Project-Playbook). This guide uses the offline evidence workflow, without the live infrastructure setup.
+The timeline builder and sample evidence are adapted from the incident-replay project in [The DevOps Side Project Playbook](https://github.com/VERIQTA-PRESS-BOOKS/Practical-Projects/tree/main/001-DevOps/Notes/06-devops-playbook). This guide uses the offline evidence workflow, without the live infrastructure setup.
 
 [More intermediate DevOps projects](../README.md) · [DevOps collection](../../README.md)

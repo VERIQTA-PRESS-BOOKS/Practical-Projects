@@ -23,6 +23,6 @@ These thresholds illustrate policy logic. Choose actual release criteria from th
 
 ## Related reading
 
-The decision logic and sample measurements adapt the release-gate project in [The DevOps Side Project Playbook](https://github.com/veriqta/VERIQTA-NOTES-WORLD/tree/main/6.%20DevOps-Side-Project-Playbook). This exercise evaluates local JSON data rather than connecting to Prometheus or deploying workloads.
+The decision logic and sample measurements adapt the release-gate project in [The DevOps Side Project Playbook](https://github.com/VERIQTA-PRESS-BOOKS/Practical-Projects/tree/main/001-DevOps/Notes/06-devops-playbook). This exercise evaluates local JSON data rather than connecting to Prometheus or deploying workloads.
 
 [More intermediate DevOps projects](../README.md) · [DevOps collection](../../README.md)

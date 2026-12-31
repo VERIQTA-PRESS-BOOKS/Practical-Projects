@@ -10,6 +10,8 @@ Build practical skills in software delivery, systems and operations. Choose a le
 
 [Explore the DevOps career hub](https://www.veriqtapress.com/roadmaps/devops-engineer/#projects) for the roadmap and follow-along project guides.
 
+[Read the DevOps notes](Notes/) for explanations, reference material and worked examples.
+
 ## Work through a project
 
 1. Choose a level and project.

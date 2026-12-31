@@ -17,6 +17,6 @@ The review flag uses an illustrative increase of at least USD 1 per day and at l
 
 ## Related reading
 
-This project adapts the cost-investigation project and synthetic dataset in [The DevOps Side Project Playbook](https://github.com/veriqta/VERIQTA-NOTES-WORLD/tree/main/6.%20DevOps-Side-Project-Playbook). It runs entirely offline and does not query billing APIs or change cloud resources.
+This project adapts the cost-investigation project and synthetic dataset in [The DevOps Side Project Playbook](https://github.com/VERIQTA-PRESS-BOOKS/Practical-Projects/tree/main/001-DevOps/Notes/06-devops-playbook). It runs entirely offline and does not query billing APIs or change cloud resources.
 
 [More intermediate DevOps projects](../README.md) · [DevOps collection](../../README.md)
