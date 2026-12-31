@@ -6,3 +6,5 @@ Supporting code and scripts for VERIQTA PRESS practical projects. Follow-along i
 - [Git release workflow](projects/devops/git-release-workflow): a versioned manifest, format checks and a review/recovery exercise.
 
 Only reviewed project files belong here. Do not commit manuscripts, credentials, real customer data or private screenshots.
+
+- [Investigate a Request Failure with Bash](projects/devops/bash-log-triage/README.md): synthetic logs, repeatable analysis and evidence.
