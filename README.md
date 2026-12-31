@@ -8,3 +8,5 @@ Supporting code and scripts for VERIQTA PRESS practical projects. Follow-along i
 Only reviewed project files belong here. Do not commit manuscripts, credentials, real customer data or private screenshots.
 
 - [Investigate a Request Failure with Bash](projects/devops/bash-log-triage/README.md): synthetic logs, repeatable analysis and evidence.
+
+- [Build a Local HTTP Health Check with Python](projects/devops/python-http-health/README.md): response contracts, failure results and integration tests.
