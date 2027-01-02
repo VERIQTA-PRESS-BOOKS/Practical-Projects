@@ -13,3 +13,8 @@ The checker expects HTTP 200 and a JSON object whose `status` is `ok`. It report
 Run `python3 tests/verify.py` from this project directory. The tests start a local service on an OS-assigned port and terminate it afterward. The timeout case is mocked; the other response cases use real local HTTP requests.
 
 [More beginner DevOps projects](../README.md) · [DevOps collection](../../README.md)
+
+
+## Check your working copy
+
+When using a separate practice directory, pass its implementation to the checks shown in the website guide. The tests then exercise your copy rather than silently checking the reference implementation.

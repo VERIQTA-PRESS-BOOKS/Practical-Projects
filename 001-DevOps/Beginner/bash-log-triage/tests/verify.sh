@@ -4,7 +4,7 @@ export LC_ALL=C
 project_dir="$(cd "$(dirname "$0")/.." && pwd)"
 test_dir="$(mktemp -d)"
 trap 'rm -rf "$test_dir"' EXIT
-script="$project_dir/starter/summarize.sh"
+script="${1:-$project_dir/starter/summarize.sh}"
 actual="$(bash "$script" "$project_dir/starter/requests.log")"
 expected='requests=12
 server_errors=3

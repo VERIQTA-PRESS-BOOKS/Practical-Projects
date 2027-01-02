@@ -1,4 +1,5 @@
 import importlib.util
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -7,7 +8,8 @@ import tempfile
 import unittest
 
 PROJECT = Path(__file__).resolve().parents[1]
-spec = importlib.util.spec_from_file_location('verify_copy', PROJECT / 'verify_copy.py')
+IMPLEMENTATION = Path(os.environ.get('VERIQTA_RESTORE_SCRIPT', str(PROJECT / 'verify_copy.py'))).resolve()
+spec = importlib.util.spec_from_file_location('verify_copy', IMPLEMENTATION)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 
@@ -48,7 +50,7 @@ class RestoreChecks(unittest.TestCase):
             module.verify(self.original, self.restored)
 
     def test_missing_directory_cli(self):
-        result = subprocess.run([sys.executable, str(PROJECT / 'verify_copy.py'), str(self.original), str(self.root / 'missing')], capture_output=True, text=True)
+        result = subprocess.run([sys.executable, str(IMPLEMENTATION), str(self.original), str(self.root / 'missing')], capture_output=True, text=True)
         self.assertEqual(result.returncode, 2)
 
 

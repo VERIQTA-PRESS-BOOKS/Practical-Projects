@@ -19,3 +19,8 @@ mean_duration_ms=112.17
 The mean covers all requests. No percentile or root cause is established by this summary. Use the website guide to narrow the evidence and explain its limits.
 
 [More beginner DevOps projects](../README.md) · [DevOps collection](../../README.md)
+
+
+## Check your working copy
+
+When using a separate practice directory, pass its implementation to the checks shown in the website guide. The tests then exercise your copy rather than silently checking the reference implementation.

@@ -11,3 +11,8 @@ The exercise uses ordinary directory copies and keeps an unchanged reference fix
 Run `python3 tests/verify.py` in this project directory. Test scenarios include matching input, equal-size changed content, missing/extra files, an empty reference, a symlink and a missing directory. Readers use separate destination names so they can inspect recovery without overwriting their working copy.
 
 [More beginner DevOps projects](../README.md) · [DevOps collection](../../README.md)
+
+
+## Check your working copy
+
+When using a separate practice directory, pass its implementation to the checks shown in the website guide. The tests then exercise your copy rather than silently checking the reference implementation.
